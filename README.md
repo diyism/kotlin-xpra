@@ -1,3 +1,7 @@
+built apk: https://github.com/diyism/kotlin-xpra/releases/download/0.0.1/kotlin-xpra-0.1-debug-localnet.apk
+
+===============================================================
+
 # kotlin-xpra
 
 A small [Xpra](https://github.com/Xpra-org/xpra) client for Android, in Kotlin and Jetpack
